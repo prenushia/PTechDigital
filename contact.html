@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | P Tech Digital</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">P<span>Tech</span></div>
+
+    <button class="hamburger" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="active" href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" style="padding-bottom: 2rem;">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>Let’s Work Together</h1>
+      <p>
+        Have a project in mind or need tech support?
+        Fill in the form below and I’ll get back to you.
+      </p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="glass-card">
+        <span>✉</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- CONTACT SECTION -->
+<main>
+  <section class="services" style="padding-top: 3rem;">
+    <h2>Contact Me</h2>
+
+    <div class="service-grid">
+
+      <!-- CONTACT FORM -->
+      <div class="service-card">
+        <form class="contact-form"
+              action="mailto:info@ptechdigital.com"
+              method="post"
+              enctype="text/plain">
+
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+
+          <button type="submit" class="btn primary">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+      <!-- CONTACT INFO -->
+      <div class="service-card">
+        <h3>Get in Touch</h3>
+        <p>
+          I work with individuals, startups, and small businesses looking for
+          reliable, modern technology solutions.
+        </p>
+
+        <p>
+          📧 <strong>Email:</strong><br>
+          <a href="mailto:info@ptechdigital.com">info@ptechdigital.com</a>
+        </p>
+
+        <p>
+          📍 <strong>Based in:</strong><br>
+          South Africa (Remote-friendly)
+        </p>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 P Tech Digital</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
